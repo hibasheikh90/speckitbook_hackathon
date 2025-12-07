@@ -1,0 +1,37 @@
+name: Deploy Docusaurus to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    name: Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+        with:
+          # Fetch all history for @docusaurus/plugin-content-docs --last-update
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v3
+        with:
+          node-version: 18
+
+      - name: Install dependencies
+        run: npm install
+        working-directory: ./ai-robotics-textbook
+
+      - name: Build Docusaurus website
+        run: npm run build
+        working-directory: ./ai-robotics-textbook
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./ai-robotics-textbook/build
+          # CNAME: your-docusaurus-site.com # Uncomment if you use a custom domain
+          # user_name: github-actions[bot] # Uncomment for GitHub Actions bot as committer
+          # user_email: github-actions[bot]@users.noreply.github.com # Uncomment for GitHub Actions bot as committer

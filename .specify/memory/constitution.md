@@ -1,55 +1,27 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+Project: AI-Native Textbook Creation on Physical AI & Humanoid Robotics
 
-## Core Principles
+Core principles:
+- Accuracy: All textbook content (ROS 2, Gazebo/Unity, NVIDIA Isaac, VLA) must be verified against official documentation, tutorials, and authoritative sources.
+- Clarity: Content must be structured for students with foundational AI knowledge; explanations should be clear, concise, and engaging.
+- Reproducibility: All code snippets, examples, and simulations included in the book must be runnable and replicable.
+- Modularity: Chapters and sections must be logically organized to reflect course modules (ROS 2, Digital Twin, Isaac, VLA).
+- Accessibility: Book must be deployable on GitHub Pages or Vercel using Docusaurus.
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+Key standards:
+- Chapter structure: Introduction → Concepts → Code Examples → Exercises → Summary.
+- Citation format: APA style for all external references.
+- Code compatibility: Python scripts must run with ROS 2 Humble/Iron, Gazebo, and NVIDIA Isaac Sim.
+- Content formatting: Follow Docusaurus Markdown conventions; include tables, images, and diagrams where applicable.
+- Version control: All edits and updates tracked via GitHub; commit messages must be descriptive.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
-
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
-
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
-
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
-
-### [PRINCIPLE_6_NAME]
+Constraints:
+- Minimum chapters: 4 modules + capstone project.
+- Word count per chapter: 1,500–3,000 words.
+- All content must be deployable via Docusaurus on GitHub Pages or Vercel.
 
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
-
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
-
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+Success criteria:
+- Complete book covering all modules and capstone project.
+- Fully formatted Docusaurus deployment accessible online.
+- All examples and simulations reproducible by students.
+- Clear and structured chapter layout with visuals, code, and exercises.

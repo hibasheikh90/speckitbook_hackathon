@@ -1,6 +1,6 @@
 ---
 id: {{ID}}
-title: {{TITLE}}
+title: "{{TITLE}}"
 stage: {{STAGE}}
 date: {{DATE_ISO}}
 surface: {{SURFACE}}
@@ -8,38 +8,35 @@ model: {{MODEL}}
 feature: {{FEATURE}}
 branch: {{BRANCH}}
 user: {{USER}}
-command: {{COMMAND}}
-labels: [{{LABELS}}]
+command: "{{COMMAND}}"
+labels: {{LABELS}}
 links:
-  spec: {{LINKS_SPEC}}
-  ticket: {{LINKS_TICKET}}
-  adr: {{LINKS_ADR}}
-  pr: {{LINKS_PR}}
-files:
+  spec: {{SPEC}}
+  ticket: {{TICKET}}
+  adr: {{ADR}}
+  pr: {{PR}}
+files_yaml: |
 {{FILES_YAML}}
-tests:
+tests_yaml: |
 {{TESTS_YAML}}
 ---
 
-## Prompt
+### User Prompt
 
+```text
 {{PROMPT_TEXT}}
+```
 
-## Response snapshot
+### Assistant Response
 
+```text
 {{RESPONSE_TEXT}}
+```
 
-## Outcome
+### Outcome
 
-- ✅ Impact: {{OUTCOME_IMPACT}}
-- 🧪 Tests: {{TESTS_SUMMARY}}
-- 📁 Files: {{FILES_SUMMARY}}
-- 🔁 Next prompts: {{NEXT_PROMPTS}}
-- 🧠 Reflection: {{REFLECTION_NOTE}}
+{{OUTCOME}}
 
-## Evaluation notes (flywheel)
+### Evaluation
 
-- Failure modes observed: {{FAILURE_MODES}}
-- Graders run and results (PASS/FAIL): {{GRADER_RESULTS}}
-- Prompt variant (if applicable): {{PROMPT_VARIANT_ID}}
-- Next experiment (smallest change to try): {{NEXT_EXPERIMENT}}
+{{EVALUATION}}
